@@ -2,6 +2,66 @@
   "updated": "2026-11-15",
   "papers": [
     {
+      "id": "10.1038/s41563-025-02392-7",
+      "title": "Geometry-driven polar antiferromagnetic metallicity in a double-layered perovskite cobaltate",
+      "journal": "Nature Materials",
+      "date": "2025-10-28",
+      "category": "Chemistry",
+      "tags": [
+        "Perovskite",
+        "Cobaltate",
+        "Magnetism"
+      ],
+      "firstAuthor": "Y. Zhou",
+      "firstAffiliation": "未確認",
+      "corresponding": "Hanghui Chen; Pu Yu（所属未確認）",
+      "summary": "Sr₃Co₂O₇における極性構造、反強磁性秩序、金属性の共存と異常ホール伝導を報告。",
+      "novelty": "層状構造の幾何学的歪みと極性反強磁性金属状態の関係を示した。",
+      "url": "https://doi.org/10.1038/s41563-025-02392-7",
+      "added": "2026-11-29",
+      "source": "curated"
+    },
+    {
+      "id": "10.1038/s41467-026-74549-0",
+      "title": "Entropy-driven order-to-disorder transition in perovskite anodes for high-performance solid oxide fuel cells",
+      "journal": "Nature Communications",
+      "date": "2026-06-19",
+      "category": "Chemistry",
+      "tags": [
+        "Perovskite",
+        "High Entropy",
+        "Defects"
+      ],
+      "firstAuthor": "Gaige Wang",
+      "firstAffiliation": "未確認",
+      "corresponding": "未確認",
+      "summary": "希土類サイトの多元素置換によるカチオン無秩序化と酸素空孔形成、水和特性の関係を調べた。",
+      "novelty": "配置エントロピーを利用したカチオン秩序とアニオン欠陥の制御。",
+      "url": "https://doi.org/10.1038/s41467-026-74549-0",
+      "added": "2026-11-29",
+      "source": "curated"
+    },
+    {
+      "id": "arxiv:2609.14150",
+      "title": "Computing the minimal perimeter polygon for digital objects in the triangular tiling",
+      "journal": "arXiv (preprint)",
+      "date": "2026-09-12",
+      "category": "Geometry",
+      "tags": [
+        "Tiling",
+        "Computational Geometry",
+        "Optimization"
+      ],
+      "firstAuthor": "Petra Wiederhold",
+      "firstAffiliation": "未確認",
+      "corresponding": "未確認",
+      "summary": "三角形タイリング上のデジタル図形について最小周長多角形を計算するアルゴリズムを提案。",
+      "novelty": "三角形格子における制約付き最小周長多角形の計算方法を構築した。",
+      "url": "https://arxiv.org/abs/2609.14150",
+      "added": "2026-11-29",
+      "source": "curated"
+    },
+    {
       "id": "10.1021/acs.chemmater.5c03181",
       "title": "Facile Synthesis of Oxyhydrides by Reaction with NaBH₄ in an Open System",
       "journal": "Chemistry of Materials",
