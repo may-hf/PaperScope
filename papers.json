@@ -2,6 +2,67 @@
   "updated": "2026-11-15",
   "papers": [
     {
+      "id": "10.1038/s41524-026-02390-6",
+      "title": "Strain-driven and electric-field-tunable self-morphotropic phase boundary in nitride perovskite",
+      "journal": "npj Computational Materials",
+      "date": "2026-11-22",
+      "category": "Chemistry",
+      "tags": [
+        "Nitride",
+        "Perovskite",
+        "Strain",
+        "DFT"
+      ],
+      "firstAuthor": "Haiwu Zhang",
+      "firstAffiliation": "Shanghai Institute of Ceramics, Chinese Academy of Sciences",
+      "corresponding": "Haiwu Zhang (Shanghai Institute of Ceramics, Chinese Academy of Sciences)",
+      "summary": "第一原理計算でLaWN₃の歪み誘起自己モルフォトロピック相境界を予測した。",
+      "novelty": "単一組成の窒化物ペロブスカイトにおける歪みを利用した相境界設計。",
+      "url": "https://doi.org/10.1038/s41524-026-02390-6",
+      "added": "2026-12-01",
+      "source": "curated"
+    },
+    {
+      "id": "10.1038/s41598-026-81750-0",
+      "title": "Tuning the magnetism of quantum spin ice Pr2Zr2O7 by Nb substitution",
+      "journal": "Scientific Reports",
+      "date": "2026-11-26",
+      "category": "Chemistry",
+      "tags": [
+        "Pyrochlore",
+        "Magnetism",
+        "Chemical Disorder"
+      ],
+      "firstAuthor": "Sujata Singh",
+      "firstAffiliation": "未確認",
+      "corresponding": "未確認",
+      "summary": "Pr₂Zr₂O₇のZrをNbで部分置換するとPrの価数や局所構造が変化し、低温磁性がガラス的状態へ移行する傾向を磁化・比熱測定で示した。",
+      "novelty": "化学置換による量子揺らぎとガラス的磁性のバランス制御。",
+      "url": "https://doi.org/10.1038/s41598-026-81750-0",
+      "added": "2026-12-01",
+      "source": "curated"
+    },
+    {
+      "id": "arxiv:2609.23783",
+      "title": "Matching Rules for a Three-Dimensional Strongly Aperiodic Monotile",
+      "journal": "arXiv (preprint)",
+      "date": "2026-09-20",
+      "category": "Geometry",
+      "tags": [
+        "Aperiodic Tiling",
+        "Monotile",
+        "Matching Rules"
+      ],
+      "firstAuthor": "Felix Flicker",
+      "firstAffiliation": "未確認",
+      "corresponding": "未確認（単著）",
+      "summary": "三次元Chairタイルの面に色付き矢印や色付き正方形による接続制約を設け、階層的な非周期充填を強制する規則を提示した。",
+      "novelty": "形状装飾とは異なる簡潔な整合規則によって同じ非周期構造を実現する方法。",
+      "url": "https://arxiv.org/abs/2609.23783",
+      "added": "2026-12-01",
+      "source": "curated"
+    },
+    {
       "id": "10.1038/s41563-025-02392-7",
       "title": "Geometry-driven polar antiferromagnetic metallicity in a double-layered perovskite cobaltate",
       "journal": "Nature Materials",
