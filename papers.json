@@ -926,6 +926,46 @@
       "novelty": "三重周期極小曲面から空間充填多面体を導く構成法を示し、平面タイリング、三次元充填、迷路状の幾何を結び付けた点が特徴。査読前プレプリント。",
       "url": "https://arxiv.org/abs/2604.07160",
       "source": "enriched"
+    },
+    {
+      "id": "10.1038/s41467-026-79158-5",
+      "title": "Nanoscopic cation heterogeneity dictates the ambient stability of halide perovskites",
+      "journal": "Nature Communications",
+      "date": "2026-11-04",
+      "tags": [
+        "Perovskite",
+        "Halide",
+        "Phase Separation"
+      ],
+      "firstAuthor": "Weizhen Wang",
+      "firstAffiliation": "The Hong Kong Polytechnic University",
+      "corresponding": "未確認",
+      "summary": "FA/Cs混合カチオン系ペロブスカイトの大気劣化を準その場STEMで観察し、Cs濃化した粒界三重点から相分離とδ-CsPbI₃の生成が進むことを示した。",
+      "novelty": "ナノスケールのカチオン分布の不均一性と局所的な劣化起点を直接関連付けた。",
+      "added": "2026-12-04",
+      "category": "Chemistry",
+      "url": "https://doi.org/10.1038/s41467-026-79158-5",
+      "source": "curated"
+    },
+    {
+      "id": "10.1038/s41893-026-01987-5",
+      "title": "O6-type layered oxides for sustainable high-energy battery cathodes",
+      "journal": "Nature Sustainability",
+      "date": "2026-11-20",
+      "tags": [
+        "Oxide",
+        "Layered Structure",
+        "Oxygen Redox"
+      ],
+      "firstAuthor": "Seongmin Kang",
+      "firstAffiliation": "Seoul National University",
+      "corresponding": "Kisuk Kang (Seoul National University)",
+      "summary": "リチウム過剰層状酸化物でO3型とO1型の構造単位が交互に組み合わさるO6型積層を実現し、構造・分光分析と第一原理計算から遷移金属移動と不可逆的な酸素二量体形成の抑制を示した。",
+      "novelty": "原子層の積層様式を設計変数として酸素酸化還元と構造可逆性を制御した。",
+      "added": "2026-12-04",
+      "category": "Chemistry",
+      "url": "https://doi.org/10.1038/s41893-026-01987-5",
+      "source": "curated"
     }
   ],
   "notes": "Unreviewed metadata candidates; corresponding authors and summaries not verified."
