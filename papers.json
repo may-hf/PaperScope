@@ -2,6 +2,27 @@
   "updated": "2026-11-15",
   "papers": [
     {
+      "id": "10.1021/jacs.6c18119",
+      "title": "Subambient Synthesis of Freestanding Monolayer Cubic ZrO2 Crystals with High Dielectric Permittivity",
+      "journal": "JACS",
+      "date": "2026-11-25",
+      "added": "2026-12-03",
+      "category": "Chemistry",
+      "tags": [
+        "Oxide",
+        "2D Materials",
+        "Metastable Phase",
+        "Synthesis"
+      ],
+      "firstAuthor": "Haofeng Sun, Xinyu Sun, Yufeng Min, Yuhang Guo (equal contribution)",
+      "firstAffiliation": "University of Science and Technology of China",
+      "corresponding": "Jing Peng; Changzheng Wu (University of Science and Technology of China)",
+      "summary": "層状ZrNClを前駆体として室温未満で変換し、バルクでは通常2000 °C以上で安定な立方晶ZrO₂の自立単層結晶を得た。低温と二次元閉じ込めによって原子移動を抑制し、前駆体のZr骨格を利用して準安定構造を保持する。比誘電率は約23.5で、HfO₂やBi₂O₃にも手法を展開した。",
+      "novelty": "低温で原子移動を抑える速度論的変換により、通常の熱力学的安定領域を外れた二次元酸化物結晶を合成した。",
+      "url": "https://doi.org/10.1021/jacs.6c18119",
+      "source": "curated"
+    },
+    {
       "id": "10.1038/s41467-026-76579-0",
       "title": "Solution-phase transition zones govern crystallographic perfection in metal halide perovskite single crystals",
       "journal": "Nature Communications",
