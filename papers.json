@@ -2,6 +2,46 @@
   "updated": "2026-11-15",
   "papers": [
     {
+      "id": "10.1038/s41467-026-79746-5",
+      "title": "Quasi-degenerate cation occupation enables oxygen-vacancy defect healing in nonlinear optical crystals",
+      "journal": "Nature Communications",
+      "date": "2026-11-23",
+      "added": "2026-12-03",
+      "category": "Chemistry",
+      "tags": [
+        "Oxide",
+        "Defects",
+        "Cation Disorder"
+      ],
+      "firstAuthor": "Jinfeng Han",
+      "firstAffiliation": "Shandong University, China",
+      "corresponding": "Dazhi Lu; Haohai Yu (Shandong University)",
+      "summary": "La₃TiGa₅O₁₄においてTiの複数サイト占有とTi³⁺/Ti⁴⁺の酸化還元柔軟性を利用し、酸化アニールで酸素空孔を除去した。EPRで検出限界以下の空孔関連欠陥濃度を達成し、非線形光学特性を改善した。",
+      "novelty": "カチオンの準縮退サイト占有を利用して置換に伴う酸素空孔の除去を促進する材料設計を提示した。",
+      "url": "https://doi.org/10.1038/s41467-026-79746-5",
+      "source": "curated"
+    },
+    {
+      "id": "arxiv:1208.2759",
+      "title": "Local Rules for Computable Planar Tilings",
+      "journal": "EPTCS",
+      "date": "2012-08-14",
+      "added": "2026-12-03",
+      "category": "Geometry",
+      "tags": [
+        "Tiling",
+        "Computability",
+        "Local Rules"
+      ],
+      "firstAuthor": "Thomas Fernique",
+      "firstAffiliation": "LIPN, CNRS & Université Paris 13",
+      "corresponding": "未確認",
+      "summary": "高次元のベクトル部分空間を離散化して得られる平面的タイリングについて、局所規則によって傾きを指定できる条件を研究した。対象となる部分空間の計算可能性が局所規則の存在と対応することを証明した。",
+      "novelty": "局所的なタイル配置制約で実現できる平面的タイリングを計算可能性によって特徴づけた。",
+      "url": "https://arxiv.org/abs/1208.2759",
+      "source": "curated"
+    },
+    {
       "id": "10.1021/jacs.6c18119",
       "title": "Subambient Synthesis of Freestanding Monolayer Cubic ZrO2 Crystals with High Dielectric Permittivity",
       "journal": "JACS",
