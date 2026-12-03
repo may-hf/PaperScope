@@ -2,6 +2,26 @@
   "updated": "2026-11-15",
   "papers": [
     {
+      "id": "10.1038/s41467-026-76579-0",
+      "title": "Solution-phase transition zones govern crystallographic perfection in metal halide perovskite single crystals",
+      "journal": "Nature Communications",
+      "date": "2026-08-15",
+      "added": "2026-12-03",
+      "category": "Chemistry",
+      "tags": [
+        "Perovskite",
+        "Crystal Growth",
+        "In situ"
+      ],
+      "firstAuthor": "Zhongyi Lin",
+      "firstAffiliation": "Zhejiang University, China",
+      "corresponding": "Deren Yang (Zhejiang University); Zhenyi Ni (Zhejiang University; Shangyu Institute of Semiconductor Materials)",
+      "summary": "FAPbBr₃単結晶の溶液成長をその場顕微蛍光分光で調べ、結晶界面から溶液側に広がる10–60 µmの遷移領域を観測した。粘度、濃度、配位環境、温度と遷移領域の幅の関係を調べ、幅が大きいほどキャリア移動度と寿命の積が高くなる相関を示した。",
+      "novelty": "溶液中の前駆体種の変化と物質輸送を担う遷移領域の幅を、単結晶品質の制御指標として提示した。",
+      "url": "https://doi.org/10.1038/s41467-026-76579-0",
+      "source": "curated"
+    },
+    {
       "id": "10.1038/s41524-026-02390-6",
       "title": "Strain-driven and electric-field-tunable self-morphotropic phase boundary in nitride perovskite",
       "journal": "npj Computational Materials",
