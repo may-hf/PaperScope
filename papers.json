@@ -966,6 +966,68 @@
       "category": "Chemistry",
       "url": "https://doi.org/10.1038/s41893-026-01987-5",
       "source": "curated"
+    },
+    {
+      "id": "10.1038/s41586-026-11486-4",
+      "title": "Hole- and electron-doped infinite-layer cuprate superconductors",
+      "journal": "Nature",
+      "date": "2026-12-01",
+      "added": "2026-12-05",
+      "category": "Chemistry",
+      "tags": [
+        "Oxide",
+        "Infinite Layer",
+        "Superconductivity",
+        "Thin Film"
+      ],
+      "firstAuthor": "Fengzhe Wang; Yueying Li; Heng Wang; Lizhi Xu (equal contribution)",
+      "firstAffiliation": "Southern University of Science and Technology; Yueying Li and Heng Wang also affiliated with Quantum Science Center of Guangdong-Hong Kong-Macao Greater Bay Area",
+      "corresponding": "未確認",
+      "summary": "無限層構造を維持した正孔ドープ(Ca,Li)CuO₂₊δと電子ドープ(Sr,Eu)CuO₂単結晶薄膜で超伝導を実現。正孔濃度約0.07で転移開始40 K超、ゼロ抵抗24 K。ARPESでフェルミアークと反強磁性境界でのバンド折り返しを観測。",
+      "novelty": "電荷供給層のない無限層銅酸化物で両極性ドープを比較できる実験系を確立。",
+      "url": "https://doi.org/10.1038/s41586-026-11486-4",
+      "source": "curated"
+    },
+    {
+      "id": "10.1038/s41586-026-11330-9",
+      "title": "Designing dislocation-driven polar vortex networks in twisted perovskites",
+      "journal": "Nature",
+      "date": "2026-11-18",
+      "added": "2026-12-05",
+      "category": "Chemistry",
+      "tags": [
+        "Perovskite",
+        "Moiré",
+        "Interface",
+        "Polar Vortex"
+      ],
+      "firstAuthor": "W. Sandholt; N. Gauquelin; J. Mangeri (equal contribution)",
+      "firstAffiliation": "Technical University of Denmark; University of Antwerp",
+      "corresponding": "N. Gauquelin (University of Antwerp); N. Pryds (Technical University of Denmark)",
+      "summary": "自立SrTiO₃層のねじれ積層で界面が再構成し、らせん転位ネットワークと面内分極渦が形成される。4D-STEMと計算で転位に伴う歪みと分極渦の関係を解析した。",
+      "novelty": "分極渦の周期性を幾何学的モアレではなく界面転位ネットワークと関連付けた。",
+      "url": "https://doi.org/10.1038/s41586-026-11330-9",
+      "source": "curated"
+    },
+    {
+      "id": "arxiv:2610.20663",
+      "title": "Crystallization of the undertile",
+      "journal": "arXiv (preprint)",
+      "date": "2026-10-14",
+      "added": "2026-12-05",
+      "category": "Geometry",
+      "tags": [
+        "Tiling",
+        "Monotile",
+        "Aperiodicity"
+      ],
+      "firstAuthor": "Arnaud Chéritat",
+      "firstAffiliation": "未確認",
+      "corresponding": "未確認",
+      "summary": "R1単一タイルによる周期的タイリングを分類し、縮小置換可能な領域間の境界パターンを解析した。非周期配置にも適用可能な分類を与えた。",
+      "novelty": "階層的な縮小置換と境界構造から単一タイルの配置を分類し、既存の非周期タイルの非周期性の再証明にも利用できる。",
+      "url": "https://arxiv.org/abs/2610.20663",
+      "source": "curated"
     }
   ],
   "notes": "Unreviewed metadata candidates; corresponding authors and summaries not verified."
