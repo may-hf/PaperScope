@@ -1028,6 +1028,86 @@
       "novelty": "階層的な縮小置換と境界構造から単一タイルの配置を分類し、既存の非周期タイルの非周期性の再証明にも利用できる。",
       "url": "https://arxiv.org/abs/2610.20663",
       "source": "curated"
+    },
+    {
+      "id": "10.1038/s41467-026-79763-4",
+      "title": "Coupled phase transitions in crystalline solids with extreme chemical disorder",
+      "journal": "Nature Communications",
+      "date": "2026-12-04",
+      "added": "2026-12-07",
+      "category": "Chemistry",
+      "tags": [
+        "Spinel",
+        "High Entropy",
+        "Magnetism"
+      ],
+      "firstAuthor": "Subha Dey",
+      "firstAffiliation": "Indian Institute of Science",
+      "corresponding": "Srimanta Middey (Indian Institute of Science)",
+      "summary": "(Mn₀.₂Co₀.₂Ni₀.₂Cu₀.₂Zn₀.₂)Cr₂O₄で100 Kの構造転移と40 Kの長距離磁気秩序に伴う転移を観測。検討した等モル置換系列ではNiとCuの共存時に転移が現れた。",
+      "novelty": "強い化学無秩序下でも局所歪みと磁性が結合した相転移が成立することを示した。",
+      "url": "https://doi.org/10.1038/s41467-026-79763-4",
+      "source": "curated"
+    },
+    {
+      "id": "10.1038/s41467-026-79545-y",
+      "title": "First-order polarization process as an alternative to antiferroelectricity",
+      "journal": "Nature Communications",
+      "date": "2026-12-04",
+      "added": "2026-12-07",
+      "category": "Chemistry",
+      "tags": [
+        "Perovskite",
+        "Thin Film",
+        "Ferroelectric"
+      ],
+      "firstAuthor": "Louis Bastogne; Lukas Korosec (equal contribution)",
+      "firstAffiliation": "Université de Liège; University of Geneva",
+      "corresponding": "Jean-Marc Triscone (University of Geneva); Marios Hadjimichael (University of Geneva; University of Warwick); Philippe Ghosez (Université de Liège)",
+      "summary": "NdGaO₃基板上の引張歪みCaTiO₃薄膜で二重分極ヒステリシスを観測し、電場誘起の急激な分極回転で説明した。",
+      "novelty": "反強誘電秩序を必要としない二重ヒステリシスの実現経路を提示した。",
+      "url": "https://doi.org/10.1038/s41467-026-79545-y",
+      "source": "curated"
+    },
+    {
+      "id": "10.1038/s41467-026-79506-5",
+      "title": "Anharmonic effect enables ultrafast ion transport in 2D niobate perovskites",
+      "journal": "Nature Communications",
+      "date": "2026-12-04",
+      "added": "2026-12-07",
+      "category": "Chemistry",
+      "tags": [
+        "Niobate",
+        "Ion Conduction",
+        "2D Materials"
+      ],
+      "firstAuthor": "Yeming Zhai; Yupeng Zhao; Peixuan Ji; Rui Li (equal contribution)",
+      "firstAffiliation": "Tianjin University; Haihe laboratories (Zhai, Ji)",
+      "corresponding": "Lei Ma (Tianjin University; Haihe Laboratory for low-dimensional electronic materials); Kai-Ge Zhou (Tianjin University; Haihe Laboratory of Sustainable Chemical Transformations)",
+      "summary": "二次元ニオブ酸塩の輸送経路で室温Li⁺、Na⁺、K⁺伝導率が最大4.1、2.3、8.3 S cm⁻¹と報告。層間Nb–O結合の振動と歪みが輸送に関与し、拡散障壁は0.2 eV未満とされた。",
+      "novelty": "非調和格子振動と層数依存の歪みをイオン輸送の設計変数として提示した。",
+      "url": "https://doi.org/10.1038/s41467-026-79506-5",
+      "source": "curated"
+    },
+    {
+      "id": "arxiv:2607.21348",
+      "title": "Frieze patterns and aperiodic tilings of the plane",
+      "journal": "arXiv (preprint)",
+      "date": "2026-07-23",
+      "added": "2026-12-07",
+      "category": "Geometry",
+      "tags": [
+        "Tiling",
+        "Aperiodicity",
+        "Frieze Patterns"
+      ],
+      "firstAuthor": "Dirk Frettlöh",
+      "firstAffiliation": "未確認",
+      "corresponding": "未確認",
+      "summary": "Dirk FrettlöhとJan Mazáčが菱形PenroseタイリングとGodrèche–Lançon–Billardタイリングの頂点に正整数を割り当て、ダイヤモンド規則を満たす非周期フリーズパターンを構成した。",
+      "novelty": "フリーズパターンの数的局所規則を非周期平面タイリングに結び付ける具体例を示した。",
+      "url": "https://arxiv.org/abs/2607.21348",
+      "source": "curated"
     }
   ],
   "notes": "Unreviewed metadata candidates; corresponding authors and summaries not verified."
