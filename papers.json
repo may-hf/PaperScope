@@ -1128,6 +1128,48 @@
       "novelty": "任意の実二次体の単数を拡大率とする非周期タイル集合の構成法を示した。完全な証明は別の完全版に掲載される。",
       "url": "https://arxiv.org/abs/2607.14693",
       "source": "curated"
+    },
+    {
+      "id": "10.1038/s41467-026-80167-7",
+      "title": "In Situ nanoscale visualization of polarization-driven exsolution in solid oxide cells",
+      "date": "2026-12-07",
+      "tags": [
+        "Perovskite",
+        "Exsolution",
+        "In situ",
+        "Oxygen Vacancy"
+      ],
+      "firstAuthor": "Zhongtao Ma",
+      "firstAffiliation": "DTU Energy, Technical University of Denmark",
+      "corresponding": "Søren Bredmose Simonsen (DTU Energy)",
+      "summary": "La₁₋ₓSrₓFeO₃₋δ電極の陰極分極に伴う鉄酸化物ナノ粒子と(La,Sr)₂FeO₄相の生成を環境TEMで直接観察した。分光測定と熱力学・DFT計算から還元と酸素空孔形成の関与を示した。",
+      "novelty": "電圧によるペロブスカイト表面の局所分解と析出過程をその場で可視化した。",
+      "journal": "Nature Communications",
+      "added": "2026-12-08",
+      "category": "Chemistry",
+      "url": "https://doi.org/10.1038/s41467-026-80167-7",
+      "source": "curated"
+    },
+    {
+      "id": "10.1038/s41467-026-80213-4",
+      "title": "Anion-regulated frameworks enable entropy engineering in sodium halide solid electrolytes",
+      "date": "2026-12-05",
+      "tags": [
+        "Mixed Anion",
+        "Halide",
+        "Disorder",
+        "Ion Conduction"
+      ],
+      "firstAuthor": "Zhi Liang Dong; Zhimin Chen; Parham Pirayesh (equal contribution)",
+      "firstAffiliation": "University of Western Ontario (Dong, Pirayesh); Newcastle University (Chen)",
+      "corresponding": "James A. Dawson (Newcastle University); Tsun-Kong Sham; Yang Zhao (University of Western Ontario)",
+      "summary": "複数アニオンを導入した非晶質ハロゲン化物系固体電解質を構築し、局所配位環境とNaイオン輸送の変化を調べた。三種類のアニオンを含む最適化試料で輸送特性と電極適合性が改善した。",
+      "novelty": "カチオン無秩序中心のエントロピー設計に対し、アニオン側の無秩序を設計変数とした。",
+      "journal": "Nature Communications",
+      "added": "2026-12-08",
+      "category": "Chemistry",
+      "url": "https://doi.org/10.1038/s41467-026-80213-4",
+      "source": "curated"
     }
   ],
   "notes": "Unreviewed metadata candidates; corresponding authors and summaries not verified."
