@@ -1108,6 +1108,26 @@
       "novelty": "フリーズパターンの数的局所規則を非周期平面タイリングに結び付ける具体例を示した。",
       "url": "https://arxiv.org/abs/2607.21348",
       "source": "curated"
+    },
+    {
+      "id": "arxiv:2607.14693",
+      "title": "Aperiodic tile sets from Sturmian lattices",
+      "journal": "arXiv (preprint)",
+      "date": "2026-07-16",
+      "added": "2026-12-08",
+      "category": "Geometry",
+      "tags": [
+        "Aperiodic Tiling",
+        "Sturmian Lattices",
+        "Matching Rules"
+      ],
+      "firstAuthor": "Shigeki Akiyama",
+      "firstAffiliation": "未確認",
+      "corresponding": "未確認",
+      "summary": "Smith Turtleに現れるSturmian格子とDelone集合の有界変位同値性を利用し、任意の二次無理数の傾きに対する非周期タイル集合を構成するアルゴリズムを提示した。",
+      "novelty": "任意の実二次体の単数を拡大率とする非周期タイル集合の構成法を示した。完全な証明は別の完全版に掲載される。",
+      "url": "https://arxiv.org/abs/2607.14693",
+      "source": "curated"
     }
   ],
   "notes": "Unreviewed metadata candidates; corresponding authors and summaries not verified."
