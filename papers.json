@@ -1170,6 +1170,47 @@
       "category": "Chemistry",
       "url": "https://doi.org/10.1038/s41467-026-80213-4",
       "source": "curated"
+    },
+    {
+      "id": "10.1038/s41467-026-79705-0",
+      "title": "Interfacial line defects as kinetic modulators of chemically driven phase transformations",
+      "journal": "Nature Communications",
+      "date": "2026-12-02",
+      "added": "2026-12-09",
+      "category": "Chemistry",
+      "tags": [
+        "Oxide",
+        "Interface",
+        "Phase Transformation",
+        "In situ"
+      ],
+      "firstAuthor": "Linna Qiao; Jianyu Wang; Hehe Zhang (equal contribution)",
+      "firstAffiliation": "Binghamton University (Qiao, Wang); Yanshan University (Zhang)",
+      "corresponding": "Lianfeng Zou (Yanshan University); Guangwen Zhou (Binghamton University)",
+      "summary": "Niの酸化を原子分解能その場観察で追跡し、NiO形成と同時に界面線欠陥が生成することを示した。転位芯ではカチオン空孔の導入が促進され、酸素の取り込みは整合界面部分で進む。",
+      "novelty": "界面線欠陥が歪み緩和だけでなく、イオン輸送経路と相変換速度を制御する役割を示した。",
+      "url": "https://doi.org/10.1038/s41467-026-79705-0",
+      "source": "curated"
+    },
+    {
+      "id": "arxiv:2609.22579",
+      "title": "Gliders on Aperiodic Monotilings: Cellular Automata on the Hat and Spectre",
+      "journal": "arXiv (preprint)",
+      "date": "2026-09-18",
+      "added": "2026-12-09",
+      "category": "Geometry",
+      "tags": [
+        "Aperiodic Tiling",
+        "Cellular Automata",
+        "Monotile"
+      ],
+      "firstAuthor": "James Edmond",
+      "firstAffiliation": "未確認",
+      "corresponding": "未確認",
+      "summary": "HatとSpectreの非周期タイリング上で頂点近傍と優先順位付き規則を用いたセルオートマトンを探索し、一定速度・方向で100万リングを移動するグライダーを計算機実験で得た。",
+      "novelty": "並進周期性のない単一タイル充填上で長距離伝播する局所動的パターンを構成した。",
+      "url": "https://arxiv.org/abs/2609.22579",
+      "source": "curated"
     }
   ],
   "notes": "Unreviewed metadata candidates; corresponding authors and summaries not verified."
