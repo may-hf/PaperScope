@@ -1211,6 +1211,87 @@
       "novelty": "並進周期性のない単一タイル充填上で長距離伝播する局所動的パターンを構成した。",
       "url": "https://arxiv.org/abs/2609.22579",
       "source": "curated"
+    },
+    {
+      "id": "10.1038/s41586-026-11385-8",
+      "title": "High-temperature superconductivity in Nd0.85Sr0.15NiO2 membranes under pressure",
+      "journal": "Nature",
+      "date": "2026-12-09",
+      "added": "2026-12-10",
+      "category": "Chemistry",
+      "tags": [
+        "Nickelate",
+        "Superconductivity",
+        "High Pressure",
+        "Thin Film"
+      ],
+      "firstAuthor": "Yonghun Lee; Mengnan Wang; Xin Wei (equal contribution)",
+      "firstAffiliation": "Stanford University; SLAC National Accelerator Laboratory",
+      "corresponding": "Yu Lin (SLAC); Harold Y. Hwang (Stanford University; SLAC)",
+      "summary": "自立Nd₀.₈₅Sr₀.₁₅NiO₂膜を高圧下で測定し、約90 GPaで転移開始74.2 K、ゼロ抵抗27.5 Kを観測した。",
+      "novelty": "基板拘束を除いた無限層薄膜の高圧測定により転移開始温度の圧力増強を示した。",
+      "url": "https://doi.org/10.1038/s41586-026-11385-8",
+      "source": "curated"
+    },
+    {
+      "id": "10.1038/s43246-026-01401-9",
+      "title": "A topotactic phase transition in the uranium oxide system",
+      "journal": "Communications Materials",
+      "date": "2026-12-08",
+      "added": "2026-12-10",
+      "category": "Chemistry",
+      "tags": [
+        "Oxide",
+        "Topotactic Reaction",
+        "Thin Film"
+      ],
+      "firstAuthor": "Jacek Wasik",
+      "firstAffiliation": "University of Bristol",
+      "corresponding": "Jacek Wasik; Ross Springell (University of Bristol)",
+      "summary": "多方位エピタキシャル薄膜を用いて立方晶UO₂(001)と斜方晶U₃O₈(130)の可逆変換を特定した。35%超の膨張・収縮を伴う。",
+      "novelty": "大きな構造変化を伴う酸化還元反応の結晶方位関係を明らかにした。",
+      "url": "https://doi.org/10.1038/s43246-026-01401-9",
+      "source": "curated"
+    },
+    {
+      "id": "10.1038/s42004-026-02282-2",
+      "title": "Emergence of cyclic [H6O6]6− species in compressed Mg(OH)2",
+      "journal": "Communications Chemistry",
+      "date": "2026-12-09",
+      "added": "2026-12-10",
+      "category": "Chemistry",
+      "tags": [
+        "Hydroxide",
+        "High Pressure",
+        "Hydrogen Bond"
+      ],
+      "firstAuthor": "Tomas Marqueño",
+      "firstAffiliation": "University of Edinburgh",
+      "corresponding": "Miriam Peña-Alvarez (University of Edinburgh)",
+      "summary": "Mg(OH)₂の230 GPaまでの圧縮によりMg層間に環状水酸基六量体が形成されることを回折・分光・計算で示した。",
+      "novelty": "層状イオン性水酸化物で水素結合の対称化による独立した環状集合体の形成を示した。",
+      "url": "https://doi.org/10.1038/s42004-026-02282-2",
+      "source": "curated"
+    },
+    {
+      "id": "arxiv:2612.06357",
+      "title": "Undecidability of Tiling by Convex Prototiles",
+      "journal": "arXiv (preprint)",
+      "date": "2026-11-30",
+      "added": "2026-12-10",
+      "category": "Geometry",
+      "tags": [
+        "Tiling",
+        "Convex Tiles",
+        "Undecidability"
+      ],
+      "firstAuthor": "Aleksa Džuklevski",
+      "firstAffiliation": "Charles University",
+      "corresponding": "未確認",
+      "summary": "Wangタイル集合を6倍の数の凸タイルに符号化し、凸タイル集合による平面充填可能性の判定が決定不能であると証明したと報告する。",
+      "novelty": "非凸形状を使わずに幾何学的符号化を実現した。査読前。",
+      "url": "https://arxiv.org/abs/2612.06357",
+      "source": "curated"
     }
   ],
   "notes": "Unreviewed metadata candidates; corresponding authors and summaries not verified."
