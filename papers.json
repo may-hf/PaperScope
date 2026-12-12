@@ -1292,6 +1292,70 @@
       "novelty": "非凸形状を使わずに幾何学的符号化を実現した。査読前。",
       "url": "https://arxiv.org/abs/2612.06357",
       "source": "curated"
+    },
+    {
+      "id": "10.1038/s41467-026-79717-w",
+      "title": "Spin orientation switching in anion-ordered layered perovskite Pb3Fe2O5F2",
+      "journal": "Nature Communications",
+      "date": "2026-12-11",
+      "added": "2026-12-12",
+      "category": "Chemistry",
+      "tags": [
+        "Mixed Anion",
+        "Oxyfluoride",
+        "Perovskite",
+        "Magnetism",
+        "Phase Transition"
+      ],
+      "firstAuthor": "Kengo Oka",
+      "firstAffiliation": "近畿大学理工学部応用化学科",
+      "corresponding": "Kengo Oka（近畿大学）; Hiroshi Kageyama（京都大学）",
+      "summary": "酸素とフッ素が秩序配列した二層Ruddlesden–Popper型酸フッ化物Pb₃Fe₂O₅F₂を固相合成した。冷却時に380 Kで反強磁性スピンの向きがc軸に垂直な方向からほぼ平行な方向に変わる。放射光X線・中性子回折、メスバウアー分光、第一原理計算により、反強誘電的構造転移とFeO₅F配位環境、Pb²⁺孤立電子対の協同効果を関連付けた。",
+      "novelty": "混合アニオンによる非等価な配位環境と構造相転移を組み合わせ、室温以上で固体の磁気異方性を切り替える機構を示した。",
+      "url": "https://doi.org/10.1038/s41467-026-79717-w",
+      "source": "curated"
+    },
+    {
+      "id": "10.1021/jacs.6c19336",
+      "title": "The CsPbCl3 → CsCdCl3 Exchange in Perovskite Nanocrystals Proceeds through Cd:CsPbCl3–Pb:CsCdCl3 Core–Shell Intermediates",
+      "journal": "JACS",
+      "date": "2026-12-04",
+      "added": "2026-12-12",
+      "category": "Chemistry",
+      "tags": [
+        "Halide",
+        "Perovskite",
+        "Cation Exchange",
+        "Metastable Phase",
+        "Nanocrystals"
+      ],
+      "firstAuthor": "Nikolaos Livakas",
+      "firstAffiliation": "Istituto Italiano di Tecnologia（イタリア）",
+      "corresponding": "Sergio Brovelli（Università degli Studi di Milano-Bicocca）; Sara Bals（University of Antwerp）; Liberato Manna（Istituto Italiano di Tecnologia）",
+      "summary": "立方晶CsPbCl₃ナノ結晶のBサイトPb²⁺をCd²⁺に交換し、50 °Cで準安定な立方晶CsCdCl₃に変換した。原子分解能電子顕微鏡などから交換が粒子表面から内部へ進み、Cdを含むCsPbCl₃コアとPbを含むCsCdCl₃シェルの中間状態を経ることを示した。中間状態では二重発光が観測され、完全交換後の幅広い発光は捕獲励起子に由来すると考察した。",
+      "novelty": "アニオン交換を伴わずにペロブスカイトのBサイトを完全交換し、準安定相への変換過程における組成の異なるコア–シェル中間構造を原子スケールで明らかにした。",
+      "url": "https://doi.org/10.1021/jacs.6c19336",
+      "source": "curated"
+    },
+    {
+      "id": "arxiv:2606.24693",
+      "title": "An aperiodic set of Wang tiles for every quadratic irrational",
+      "journal": "arXiv（プレプリント）",
+      "date": "2026-06-23",
+      "added": "2026-12-12",
+      "category": "Geometry",
+      "tags": [
+        "Wang Tiles",
+        "Aperiodic Tiling",
+        "Number Theory"
+      ],
+      "firstAuthor": "Jarkko Kari",
+      "firstAffiliation": "University of Turku（フィンランド）",
+      "corresponding": "未確認",
+      "summary": "縦横の縞模様を持つWangタイルについて、放物線に外接する四角形を用いた幾何学的議論で縞の密度の無理性を導き、非周期性の十分条件を示した。Penroseタイリングを符号化した24種のWangタイルなどにも適用した。",
+      "novelty": "同じ実二次数体に属する0〜1の任意の二つの無理数に対し、それらを縦横の縞密度として実現する有限非周期Wangタイル集合を構成した。",
+      "url": "https://arxiv.org/abs/2606.24693",
+      "source": "curated"
     }
   ],
   "notes": "Unreviewed metadata candidates; corresponding authors and summaries not verified."
