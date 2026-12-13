@@ -1356,6 +1356,67 @@
       "novelty": "同じ実二次数体に属する0〜1の任意の二つの無理数に対し、それらを縦横の縞密度として実現する有限非周期Wangタイル集合を構成した。",
       "url": "https://arxiv.org/abs/2606.24693",
       "source": "curated"
+    },
+    {
+      "id": "10.1038/s43246-026-01437-x",
+      "title": "Curiosity-driven human-in-the-loop discovery of functional solid solutions",
+      "journal": "Communications Materials",
+      "date": "2026-12-12",
+      "added": "2026-12-14",
+      "category": "Chemistry",
+      "tags": [
+        "Perovskite",
+        "Solid Solution",
+        "Machine Learning"
+      ],
+      "firstAuthor": "Achintha Ihalage; Hangfeng Zhang (equal contribution)",
+      "firstAffiliation": "未確認",
+      "corresponding": "未確認",
+      "summary": "機械学習、文献情報、合成可能性と新規性のPareto解析を組み合わせ、人間の判断を介して候補を選定。4種類の新規単相無秩序ペロブスカイトとLa(Al₀.₅Cr₀.₅)O₃を合成した。",
+      "novelty": "計算予測だけでなく実験合成まで含む固溶体探索手法を実証した。",
+      "url": "https://doi.org/10.1038/s43246-026-01437-x",
+      "source": "curated"
+    },
+    {
+      "id": "10.1038/s41565-026-02354-3",
+      "title": "Engineering grain boundary commensurability for ferroelectric stabilization in hafnia-based films",
+      "journal": "Nature Nanotechnology",
+      "date": "2026-12-08",
+      "added": "2026-12-14",
+      "category": "Chemistry",
+      "tags": [
+        "Oxide",
+        "Thin Film",
+        "Ferroelectric",
+        "Grain Boundary"
+      ],
+      "firstAuthor": "Chuqiao Shi; Xinyan Li (equal contribution)",
+      "firstAffiliation": "未確認",
+      "corresponding": "未確認",
+      "summary": "Hf₀.₅Zr₀.₅O₂薄膜の粒界を電子ptychographyで三次元解析し、整合性の高い粒界が非極性正方晶相を抑制することを示した。粒界を制御した薄膜で残留分極が約60%増加した。",
+      "novelty": "粒界の幾何学的整合性を極性斜方晶相の安定化に利用した。",
+      "url": "https://doi.org/10.1038/s41565-026-02354-3",
+      "source": "curated"
+    },
+    {
+      "id": "10.1038/s41467-026-79603-5",
+      "title": "Realizing a long-missing uniform tiling in metal-organic frameworks via node-linker matching",
+      "journal": "Nature Communications",
+      "date": "2026-12-03",
+      "added": "2026-12-14",
+      "category": "Geometry",
+      "tags": [
+        "Uniform Tiling",
+        "MOF",
+        "Topology"
+      ],
+      "firstAuthor": "Hong Kyu Lee; Joohan Nam; Jonghyeon Lee (equal contribution)",
+      "firstAffiliation": "未確認",
+      "corresponding": "未確認",
+      "summary": "Zn₄O構築単位と角度を持つカルバゾールジカルボン酸リンカーを組み合わせ、未実現だったtfsトポロジーのMOFを合成し単結晶XRDで確認した。",
+      "novelty": "一様タイリングの頂点幾何と化学的構築単位の適合性から未実現ネットワークを設計した。",
+      "url": "https://doi.org/10.1038/s41467-026-79603-5",
+      "source": "curated"
     }
   ],
   "notes": "Unreviewed metadata candidates; corresponding authors and summaries not verified."
