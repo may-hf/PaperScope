@@ -1417,6 +1417,71 @@
       "novelty": "一様タイリングの頂点幾何と化学的構築単位の適合性から未実現ネットワークを設計した。",
       "url": "https://doi.org/10.1038/s41467-026-79603-5",
       "source": "curated"
+    },
+    {
+      "id": "10.1038/s41586-026-11344-3",
+      "title": "Electric and magnetic multipoles in g-wave altermagnet CrSb",
+      "journal": "Nature",
+      "date": "2026-12-09",
+      "added": "2026-12-15",
+      "category": "Chemistry",
+      "tags": [
+        "Magnetism",
+        "CrSb",
+        "Altermagnetism",
+        "Synchrotron",
+        "Neutron Diffraction"
+      ],
+      "firstAuthor": "Ryo Misawa",
+      "firstAffiliation": "東京大学（応用物理学専攻・量子相エレクトロニクス研究センター）",
+      "corresponding": "Ryo Misawa（東京大学）; Max Hirschberger（東京大学・理化学研究所）",
+      "summary": "CrSbの高エネルギー放射光単結晶X線回折と偏極中性子回折を行い、価電子密度とスピン密度の異方性を解析した。Cr副格子間で交替する電気16極子秩序と、反強磁性双極子秩序との共存による磁気32極子を特定した。Wannier模型からg波型のスピン分裂との関係を考察した。",
+      "novelty": "g波交替磁性の高次多極子秩序を実空間の電子密度・スピン密度から直接検証し、運動量空間のスピン分裂と結び付けた。",
+      "url": "https://doi.org/10.1038/s41586-026-11344-3",
+      "source": "curated"
+    },
+    {
+      "id": "10.1038/s41467-026-80234-z",
+      "title": "Strain-Engineered highly lattice-mismatched epitaxial halide perovskite core-shell heterostructures",
+      "journal": "Nature Communications",
+      "date": "2026-12-14",
+      "added": "2026-12-15",
+      "category": "Chemistry",
+      "tags": [
+        "Perovskite",
+        "Halide",
+        "Anion Exchange",
+        "Strain",
+        "Interface"
+      ],
+      "firstAuthor": "Fuying Wang",
+      "firstAffiliation": "中国科学技術大学（School of Chemistry and Materials Science; Suzhou Institute for Advanced Research）",
+      "corresponding": "Qiuchen Zhao（吉林大学）; Minliang Lai（中国科学技術大学）",
+      "summary": "気相からの表面交換と熱活性化された固体内ハロゲン輸送を組み合わせ、格子不整合が10%を超えるCsPbCl₃@CsPbI₃コア–シェル構造をエピタキシャル合成した。界面の微小なねじれ角とCsPbI₃シェル内のPbI₆八面体の異方的傾斜が歪みを緩和し、CsPbI₃相の熱・光・環境安定性を改善した。査読・受理済み早期公開版。",
+      "novelty": "強く格子不整合を持ち相互固溶しにくいハロゲン化物ペロブスカイト間で、アニオン交換と局所的な歪み緩和を利用して整合性のある界面を形成した。",
+      "url": "https://doi.org/10.1038/s41467-026-80234-z",
+      "source": "curated"
+    },
+    {
+      "id": "10.1107/s2053273326003918",
+      "title": "Renormalization techniques for inflation systems and some of their applications",
+      "journal": "Acta Crystallographica Section A: Foundations and Advances",
+      "date": "2026-05-26",
+      "added": "2026-12-15",
+      "category": "Geometry",
+      "tags": [
+        "Aperiodic Tiling",
+        "Inflation",
+        "Diffraction",
+        "Quasicrystal"
+      ],
+      "firstAuthor": "Michael Baake",
+      "firstAffiliation": "Bielefeld University, Faculty of Mathematics（ドイツ）",
+      "corresponding": "Neil Mañibo（Bielefeld University）",
+      "summary": "自己相似な膨張置換タイリングに対する厳密な繰り込み法の総説。タイル配置の相関や窓領域の共変動関数を再帰的に計算する枠組みを概説し、単一非周期タイルの回折パターンを任意精度で計算する例や、スペクトルの分類に関する応用を紹介した。arXiv:2606.19645は同論文の版。",
+      "novelty": "階層的な非周期構造の相関・回折・スペクトルを膨張置換とモデル集合の枠組みから統一的に扱う最近の成果を整理した総説。",
+      "url": "https://doi.org/10.1107/s2053273326003918",
+      "source": "curated"
     }
   ],
   "notes": "Unreviewed metadata candidates; corresponding authors and summaries not verified."
