@@ -1482,6 +1482,47 @@
       "novelty": "階層的な非周期構造の相関・回折・スペクトルを膨張置換とモデル集合の枠組みから統一的に扱う最近の成果を整理した総説。",
       "url": "https://doi.org/10.1107/s2053273326003918",
       "source": "curated"
+    },
+    {
+      "id": "10.1038/s43246-026-01451-z",
+      "title": "Ion migration and reversible redox-induced electrochromism in lead-free A3Sb2X9 and Cs2AgBiBr6 halide perovskites",
+      "journal": "Communications Materials",
+      "date": "2026-12-15",
+      "added": "2026-12-18",
+      "category": "Chemistry",
+      "tags": [
+        "Halide",
+        "Perovskite",
+        "Ion Migration",
+        "Redox"
+      ],
+      "firstAuthor": "Aruchamy Kathirvel",
+      "firstAffiliation": "University of Hyogo",
+      "corresponding": "Chandran Sudakar (Indian Institute of Technology Madras)",
+      "summary": "鉛フリーハロゲン化物の電場誘起アニオン移動と酸化還元を利用し、Rb₃Sb₂I₉の赤色・黒色間の可逆変化を実証した。その場発光・ラマン分光で欠陥形成と局所結合の変化を調べた。",
+      "novelty": "通常は劣化要因となるアニオン移動を可逆的な光学応答に利用し、複数組成で実証した。",
+      "url": "https://doi.org/10.1038/s43246-026-01451-z",
+      "source": "curated"
+    },
+    {
+      "id": "arxiv:2612.10328",
+      "title": "The Full Wallpaper Groups of Doubly Periodic Mixed Cairo-Prismatic Tilings",
+      "journal": "arXiv (preprint)",
+      "date": "2026-12-07",
+      "added": "2026-12-18",
+      "category": "Geometry",
+      "tags": [
+        "Tiling",
+        "Pentagons",
+        "Wallpaper Groups"
+      ],
+      "firstAuthor": "Jie Zhu",
+      "firstAffiliation": "未確認",
+      "corresponding": "未確認",
+      "summary": "等面積のCairo型とprismatic型五角形を混合する二重周期タイリングの壁紙群を分類し、可能な8群すべての構成を与えた。",
+      "novelty": "混合五角形タイリングの対称性を完全分類し、既存リストにない7面の商構造も提示した。",
+      "url": "https://arxiv.org/abs/2612.10328",
+      "source": "curated"
     }
   ],
   "notes": "Unreviewed metadata candidates; corresponding authors and summaries not verified."
