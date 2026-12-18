@@ -1523,6 +1523,27 @@
       "novelty": "混合五角形タイリングの対称性を完全分類し、既存リストにない7面の商構造も提示した。",
       "url": "https://arxiv.org/abs/2612.10328",
       "source": "curated"
+    },
+    {
+      "id": "10.1038/s41586-026-11382-x",
+      "title": "Evidence for quadruple spin-texture locking in a 2D d-wave altermagnet",
+      "journal": "Nature",
+      "date": "2026-12-16",
+      "added": "2026-12-19",
+      "category": "Chemistry",
+      "tags": [
+        "Mixed Anion",
+        "Vanadium",
+        "Altermagnetism",
+        "Electronic Structure"
+      ],
+      "firstAuthor": "Dan Mu; Bei Jiang; Qingchen Duan; Xingkai Cheng (equal contribution)",
+      "firstAffiliation": "未確認",
+      "corresponding": "未確認",
+      "summary": "層状酸セレン化物RbV₂Se₂Oについてスピン分解走査トンネル顕微鏡測定と準粒子干渉解析を行い、交替磁性に対応するスピン分布を調べた。",
+      "novelty": "実空間と運動量空間の両方から交替磁性に特徴的なスピン構造を検証した。",
+      "url": "https://doi.org/10.1038/s41586-026-11382-x",
+      "source": "curated"
     }
   ],
   "notes": "Unreviewed metadata candidates; corresponding authors and summaries not verified."
