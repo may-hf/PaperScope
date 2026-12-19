@@ -1544,6 +1544,46 @@
       "novelty": "実空間と運動量空間の両方から交替磁性に特徴的なスピン構造を検証した。",
       "url": "https://doi.org/10.1038/s41586-026-11382-x",
       "source": "curated"
+    },
+    {
+      "id": "10.1038/s41467-026-79914-7",
+      "title": "Room-temperature in situ phase transformation enables inorganic tin-based perovskite nanocrystals with enhanced photophysical properties",
+      "journal": "Nature Communications",
+      "date": "2026-12-18",
+      "added": "2026-12-20",
+      "category": "Chemistry",
+      "tags": [
+        "Halide",
+        "Perovskite",
+        "Phase Transformation"
+      ],
+      "firstAuthor": "Huiyun Wei",
+      "firstAffiliation": "未確認",
+      "corresponding": "未確認",
+      "summary": "二次元(OAm)₂SnX₄中間体からのSn²⁺供給を溶媒で制御し、CsXナノ結晶を室温で立方晶CsSnX₃へ変換した。CsSnI₃の発光量子収率22.47%、キャリア寿命503.06 nsを報告した。",
+      "novelty": "核生成とSn²⁺導入を分離して高温型結晶相を室温で合成する経路を示した。",
+      "url": "https://doi.org/10.1038/s41467-026-79914-7",
+      "source": "curated"
+    },
+    {
+      "id": "arxiv:2603.27827",
+      "title": "Unboundedness of the Heesch Number for Hyperbolic Convex Monotiles",
+      "journal": "arXiv (preprint)",
+      "date": "2026-03-29",
+      "added": "2026-12-20",
+      "category": "Geometry",
+      "tags": [
+        "Tiling",
+        "Hyperbolic Geometry",
+        "Heesch Number"
+      ],
+      "firstAuthor": "Arun Maiti",
+      "firstAffiliation": "未確認",
+      "corresponding": "未確認",
+      "summary": "双曲平面の凸単一タイルのHeesch数が有界でないことを示し、半正則タイリングの双対から弱非周期的な凸単一タイルの例を構成した。",
+      "novelty": "局所的に多数の層を敷き詰められても平面全体を充填できない凸タイルの構成を示した。",
+      "url": "https://arxiv.org/abs/2603.27827",
+      "source": "curated"
     }
   ],
   "notes": "Unreviewed metadata candidates; corresponding authors and summaries not verified."
