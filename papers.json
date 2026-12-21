@@ -1625,6 +1625,66 @@
       "novelty": "単一タイルの充填と展開可能な切り紙構造を結び付け、周期・非周期の両方に構成法を示した。",
       "url": "https://doi.org/10.1038/s44455-026-00050-9",
       "source": "curated"
+    },
+    {
+      "id": "10.1038/s41586-026-11367-w",
+      "title": "Evidence for superconductivity onset close to 270 K in pressurized ternary La–Sc–H",
+      "journal": "Nature",
+      "date": "2026-12-16",
+      "category": "Chemistry",
+      "tags": [
+        "Hydride",
+        "High Pressure",
+        "Superconductivity"
+      ],
+      "firstAuthor": "Feng Du; Chunyu Mark Guo (equal contribution)",
+      "firstAffiliation": "Max Planck Institute for Chemistry; Max Planck Institute for the Structure and Dynamics of Matter",
+      "corresponding": "Feng Du; Alexander P. Drozdov (MPI for Chemistry); Chunyu Mark Guo (MPSD); Panpan Kong (Institute of Physics, CAS; UCAS)",
+      "summary": "240–260 GPaで合成したLa–Sc水素化物で転移開始258–267 K、ゼロ抵抗最大243 Kを観測。磁場依存性と磁気抵抗の履歴を報告した。",
+      "novelty": "微細加工した前駆体を用い、高温超伝導の再現性と渦ピンニングの証拠を示した。",
+      "url": "https://doi.org/10.1038/s41586-026-11367-w",
+      "added": "2026-12-22",
+      "source": "curated"
+    },
+    {
+      "id": "10.1038/s41586-026-11438-y",
+      "title": "Evidence for superconductivity above 270 K in pressurized ternary La–Sc–H",
+      "journal": "Nature",
+      "date": "2026-12-16",
+      "category": "Chemistry",
+      "tags": [
+        "Hydride",
+        "High Pressure",
+        "Superconductivity"
+      ],
+      "firstAuthor": "Yinggang Song",
+      "firstAffiliation": "未確認",
+      "corresponding": "未確認",
+      "summary": "195–268 GPaで270 K超の転移開始を報告。ゼロ抵抗温度は冷却時最大262 K、昇温時287 K。放射光XRDから六方晶LaSc₂H₂₄を提案し、14試料で再現性を評価した。",
+      "novelty": "三元水素化物の高温超伝導の輸送測定と六方晶構造モデルを提示した。",
+      "url": "https://doi.org/10.1038/s41586-026-11438-y",
+      "added": "2026-12-22",
+      "source": "curated"
+    },
+    {
+      "id": "arxiv:2612.28486",
+      "title": "Undecidability of tiling the plane by translations of two tiles",
+      "journal": "arXiv (preprint)",
+      "date": "2026-12-16",
+      "category": "Geometry",
+      "tags": [
+        "Tiling",
+        "Computational Geometry",
+        "Undecidability"
+      ],
+      "firstAuthor": "Chao Yang",
+      "firstAffiliation": "未確認",
+      "corresponding": "未確認",
+      "summary": "Chao YangとJian Shenは整数格子の二つの有限部分集合を平行移動だけで敷き詰められるかという問題がco-RE完全であることを証明した。",
+      "novelty": "二種類のタイルに限定しても充填可能性の一般的判定が決定不能であることを示した。",
+      "url": "https://arxiv.org/abs/2612.28486",
+      "added": "2026-12-22",
+      "source": "curated"
     }
   ],
   "notes": "Unreviewed metadata candidates; corresponding authors and summaries not verified."
