@@ -1584,6 +1584,47 @@
       "novelty": "局所的に多数の層を敷き詰められても平面全体を充填できない凸タイルの構成を示した。",
       "url": "https://arxiv.org/abs/2603.27827",
       "source": "curated"
+    },
+    {
+      "id": "10.1038/s41467-026-80470-3",
+      "title": "Geometry-entropy-interaction coupling enables halide homogenization of bromide-rich wide-bandgap perovskites for high-performance tandem solar cells",
+      "journal": "Nature Communications",
+      "date": "2026-12-16",
+      "added": "2026-12-21",
+      "category": "Chemistry",
+      "tags": [
+        "Perovskite",
+        "Mixed Halide",
+        "Phase Stability"
+      ],
+      "firstAuthor": "You Chen; Zhaojin Wang; Xiao-Xin Yang; Xueying Yang; Zhenzhen Zhang (equal contribution)",
+      "firstAffiliation": "未確認",
+      "corresponding": "Xiao Wang (Suzhou Laboratoryほか); Hengkai Zhang (Chinese University of Hong Kong); Yuze Lin（所属未確認）; Yang Bai（所属未確認）",
+      "summary": "RbとDMAをAサイトに共導入し、格子幾何、配置エントロピー、カチオン–アニオン相互作用を調整してI/Br等モル組成の相分離を抑制した。XPS・発光マッピングと第一原理計算で均一性を評価した。",
+      "novelty": "三つの熱力学的要因を組み合わせ、核生成段階から混合ハロゲンの均一化を図った。",
+      "url": "https://doi.org/10.1038/s41467-026-80470-3",
+      "source": "curated"
+    },
+    {
+      "id": "10.1038/s44455-026-00050-9",
+      "title": "Monotile kirigami",
+      "journal": "npj Metamaterials",
+      "date": "2026-12-14",
+      "added": "2026-12-21",
+      "category": "Geometry",
+      "tags": [
+        "Tiling",
+        "Kirigami",
+        "Aperiodic",
+        "Symmetry"
+      ],
+      "firstAuthor": "Hugo Hiu Chak Cheng",
+      "firstAffiliation": "未確認",
+      "corresponding": "未確認",
+      "summary": "単一タイルに基づく展開可能な切り紙構造を明示的に構成した。周期構造は17種類の壁紙群を網羅し、非周期構造は準結晶パターンやポリカイトタイリングを含む。展開に伴う形状・寸法変化も理論・計算で解析した。",
+      "novelty": "単一タイルの充填と展開可能な切り紙構造を結び付け、周期・非周期の両方に構成法を示した。",
+      "url": "https://doi.org/10.1038/s44455-026-00050-9",
+      "source": "curated"
     }
   ],
   "notes": "Unreviewed metadata candidates; corresponding authors and summaries not verified."
