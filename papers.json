@@ -1685,6 +1685,47 @@
       "url": "https://arxiv.org/abs/2612.28486",
       "added": "2026-12-22",
       "source": "curated"
+    },
+    {
+      "id": "10.1021/jacs.6c17826",
+      "title": "All-Surface Ceria: Assembling Surface-Dominated Structures from a Non-Layered Oxide into Ordered Structures",
+      "journal": "Journal of the American Chemical Society",
+      "date": "2026-12-14",
+      "category": "Chemistry",
+      "tags": [
+        "Oxide",
+        "Nanosheet",
+        "Surface",
+        "Synthesis"
+      ],
+      "firstAuthor": "Eisuke Yamamoto",
+      "firstAffiliation": "名古屋大学 未来材料・システム研究所",
+      "corresponding": "Eisuke Yamamoto; Minoru Osada（名古屋大学）",
+      "summary": "Ce含有固相界面活性剤結晶を前駆体兼鋳型として厚さ約1 nmの蛍石型CeO₂単結晶ナノシートを合成し、規則積層体を作製した。単結晶構造は700 ℃まで、積層構造は約500 ℃まで保持され、集積膜はバルクより高い伝導特性を示した。",
+      "novelty": "非層状酸化物の表面近傍構造を独立した二次元構成単位として合成・集積した。",
+      "url": "https://doi.org/10.1021/jacs.6c17826",
+      "added": "2026-12-23",
+      "source": "curated"
+    },
+    {
+      "id": "arxiv:2610.05438",
+      "title": "Area and diameter gaps for hyperbolic monotiles",
+      "journal": "arXiv (preprint)",
+      "date": "2026-10-04",
+      "category": "Geometry",
+      "tags": [
+        "Tiling",
+        "Hyperbolic Geometry",
+        "Monotile"
+      ],
+      "firstAuthor": "Yixi Liao",
+      "firstAffiliation": "未確認",
+      "corresponding": "未確認",
+      "summary": "Yixi LiaoとErxiao Wangは双曲平面の測地線多角形単一タイルの直径と閉双曲曲面の単一形状タイリングのタイル面積に正の下限を証明した。各真正頂点に三枚以上のタイルが接する条件では辺数に依存しない下限を得た。",
+      "novelty": "双曲タイリングのタイル寸法の制約を定量化し、辺数制限を外した場合の小直径構成も示した。",
+      "url": "https://arxiv.org/abs/2610.05438",
+      "added": "2026-12-23",
+      "source": "curated"
     }
   ],
   "notes": "Unreviewed metadata candidates; corresponding authors and summaries not verified."
