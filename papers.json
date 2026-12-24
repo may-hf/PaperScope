@@ -1726,6 +1726,46 @@
       "url": "https://arxiv.org/abs/2610.05438",
       "added": "2026-12-23",
       "source": "curated"
+    },
+    {
+      "id": "10.1021/acs.chemmater.6c01806",
+      "title": "Site Selectivity Governing Alkali Mixing in the Honeycomb Layered Li2−xNaxSnS3 Solid Solution",
+      "journal": "Chemistry of Materials",
+      "date": "2026-12-03",
+      "category": "Chemistry",
+      "tags": [
+        "Sulfide",
+        "Solid Solution",
+        "Layered Structure"
+      ],
+      "firstAuthor": "Eunice Mumba Mpanga",
+      "firstAffiliation": "未確認",
+      "corresponding": "Romain Berthelot（所属未確認）",
+      "summary": "Li₂SnS₃とNa₂SnS₃の反応後に急冷することで全組成域の固溶体を得た。DFT、放射光粉末XRD、MAS NMRにより、Na置換がアルカリ層から始まり、Li₀.₅Na₁.₅SnS₃を越えるとハニカム層にも進むことを示した。",
+      "novelty": "非ランダムなサイト選択的置換と、主にアルカリ層の膨張による構造応答を明らかにした。",
+      "url": "https://doi.org/10.1021/acs.chemmater.6c01806",
+      "added": "2026-12-25",
+      "source": "curated"
+    },
+    {
+      "id": "10.1103/jmsx-2g8l",
+      "title": "Electronic Reconstruction at the Quasicrystal-Moiré Crossover in Twisted Bilayer Graphene",
+      "journal": "Physical Review Letters",
+      "date": "2026-08-11",
+      "category": "Geometry",
+      "tags": [
+        "Quasicrystal",
+        "Moiré",
+        "Graphene"
+      ],
+      "firstAuthor": "Kuo-En Chang; Aitor Garcia-Ruiz（共同筆頭）",
+      "firstAffiliation": "国立成功大学（台湾）",
+      "corresponding": "Ming-Hao Liu; Tse-Ming Chen（国立成功大学）",
+      "summary": "約29°のねじれ二層グラフェンで準十二回対称性とモアレ周期性の共存を電子顕微鏡で観測した。磁気輸送測定では層間Umklapp散乱による混成と、温度上昇に伴うランダウ準位の縮退度の4から12への変化を観測した。",
+      "novelty": "大角度ねじれでも準周期構造が低エネルギー電子状態を再構成することを示した。",
+      "url": "https://doi.org/10.1103/jmsx-2g8l",
+      "added": "2026-12-25",
+      "source": "curated"
     }
   ],
   "notes": "Unreviewed metadata candidates; corresponding authors and summaries not verified."
