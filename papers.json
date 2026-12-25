@@ -1766,6 +1766,26 @@
       "url": "https://doi.org/10.1103/jmsx-2g8l",
       "added": "2026-12-25",
       "source": "curated"
+    },
+    {
+      "id": "10.1103/bf13-2gwv",
+      "title": "Microscopic design rule for spin supersolids in triangular-lattice magnets",
+      "journal": "Physical Review Letters",
+      "date": "2026-12-17",
+      "added": "2026-12-26",
+      "category": "Chemistry",
+      "tags": [
+        "Cobalt",
+        "Triangular Lattice",
+        "Quantum Magnetism"
+      ],
+      "firstAuthor": "Ryota Ono",
+      "firstAffiliation": "日本原子力研究開発機構",
+      "corresponding": "未確認",
+      "summary": "三角格子Coリン酸塩・亜セレン酸塩の交換異方性が三方晶結晶場分裂とスピン軌道相互作用の比で決まることを理論的に示し、12の新規候補組成を予測した。",
+      "novelty": "局所結晶場の制御によるスピン超固体の微視的材料設計指針を示した。候補の実験的実証は未実施。",
+      "url": "https://doi.org/10.1103/bf13-2gwv",
+      "source": "curated"
     }
   ],
   "notes": "Unreviewed metadata candidates; corresponding authors and summaries not verified."
