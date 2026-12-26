@@ -1786,6 +1786,48 @@
       "novelty": "局所結晶場の制御によるスピン超固体の微視的材料設計指針を示した。候補の実験的実証は未実施。",
       "url": "https://doi.org/10.1103/bf13-2gwv",
       "source": "curated"
+    },
+    {
+      "id": "10.1038/s41557-026-02267-7",
+      "title": "An open-framework boron allotrope exhibiting high conductivity and plasticity",
+      "journal": "Nature Chemistry",
+      "date": "2026-09-23",
+      "added": "2026-12-27",
+      "category": "Chemistry",
+      "tags": [
+        "Boron",
+        "Allotrope",
+        "High Pressure",
+        "Metastable Materials",
+        "Electrical Conductivity"
+      ],
+      "firstAuthor": "Feng Chen",
+      "firstAffiliation": "燕山大学（中国）",
+      "corresponding": "Xiao-Ji Weng; Xiang-Feng Zhou（燕山大学）",
+      "summary": "高圧下で合成したNa₄B₆₀からNaを脱離させ、B₁₂正二十面体が三角形のB₃単位で連結された開放骨格型ホウ素同素体Imma-B₆₀を得た。バンドギャップは0.2 eV未満、電気伝導率は約900 S/mで、転位すべりによる約23%の塑性変形を示した。",
+      "novelty": "前駆体を経由したゲスト原子脱離により、電気伝導性と塑性変形能を併せ持つ準安定な元素ホウ素の結晶構造を実現した。",
+      "url": "https://doi.org/10.1038/s41557-026-02267-7",
+      "source": "curated"
+    },
+    {
+      "id": "arxiv:2612.35182",
+      "title": "An Aperiodic Set of Two Convex Polygons",
+      "journal": "arXiv",
+      "date": "2026-12-21",
+      "added": "2026-12-27",
+      "category": "Geometry",
+      "tags": [
+        "Tiling",
+        "Aperiodic Tiling",
+        "Convex Polygons"
+      ],
+      "firstAuthor": "Andrew Bayly",
+      "firstAffiliation": "Independent Researcher（米国サンフランシスコ）",
+      "corresponding": "Andrew Bayly（Independent Researcher）",
+      "summary": "既知の非周期タイルTile(4,3)を4枚の凸五角形と1枚の凸七角形に分割した。2種類の多角形による任意の平面充填が、元のTile(4,3)へ一意に再構成できることを辺長と角度によって証明した。",
+      "novelty": "追加のマッチング規則を必要としない非周期的な凸多角形タイル集合を、既知の3種類から2種類へ削減したと報告するプレプリント。",
+      "url": "https://arxiv.org/abs/2612.35182",
+      "source": "curated"
     }
   ],
   "notes": "Unreviewed metadata candidates; corresponding authors and summaries not verified."
