@@ -1828,6 +1828,28 @@
       "novelty": "追加のマッチング規則を必要としない非周期的な凸多角形タイル集合を、既知の3種類から2種類へ削減したと報告するプレプリント。",
       "url": "https://arxiv.org/abs/2612.35182",
       "source": "curated"
+    },
+    {
+      "id": "10.1021/acs.inorgchem.6c03728",
+      "title": "Phase Selectivity in LnSrCoO4 (Ln = La–Gd) Using Hydrogen-Free and Hydride Reduction Methods",
+      "journal": "Inorganic Chemistry",
+      "date": "2026-10-05",
+      "added": "2027-01-01",
+      "category": "Chemistry",
+      "tags": [
+        "Oxyhydride",
+        "Topochemical Reduction",
+        "Perovskite",
+        "Cobalt",
+        "Oxygen Vacancy"
+      ],
+      "firstAuthor": "Thomas J. Whoriskey",
+      "firstAffiliation": "Johns Hopkins University（米国）",
+      "corresponding": "Thomas J. Whoriskey; Tyrel M. McQueen（ともに Johns Hopkins University）",
+      "summary": "LnSrCoO4（Ln = La, Pr, Nd, Sm, Eu, Gd）をCaH2および水素を含まないAxAlGaで還元。300 °Cでは両手法で酸素欠損相が生成し、350 °CではCaH2で酸水素化物との混相が生じる一方、水素を含まない還元剤では酸素欠損相が維持された。",
+      "novelty": "Sm、Eu、Gdへ酸素欠損相・酸水素化物の組成範囲を拡張し、水素を含まない還元法による単相酸素欠損相の生成温度範囲の拡大を示した。",
+      "url": "https://doi.org/10.1021/acs.inorgchem.6c03728",
+      "source": "curated"
     }
   ],
   "notes": "Unreviewed metadata candidates; corresponding authors and summaries not verified."
