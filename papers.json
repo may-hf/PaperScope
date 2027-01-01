@@ -1850,6 +1850,51 @@
       "novelty": "Sm、Eu、Gdへ酸素欠損相・酸水素化物の組成範囲を拡張し、水素を含まない還元法による単相酸素欠損相の生成温度範囲の拡大を示した。",
       "url": "https://doi.org/10.1021/acs.inorgchem.6c03728",
       "source": "curated"
+    },
+    {
+      "id": "10.1021/acs.chemmater.6c02020",
+      "title": "A Stable and Highly Selective Sodium Solid-State Electrolyte—High-Energy Mechanochemical Treatment of Disodium Dodecahydridododecaborate",
+      "journal": "Chemistry of Materials",
+      "date": "2026-12-08",
+      "added": "2027-01-02",
+      "category": "Chemistry",
+      "tags": [
+        "Solid Electrolyte",
+        "Hydridoborate",
+        "Mechanochemistry",
+        "Sodium-ion Conductivity",
+        "Dynamic Disorder"
+      ],
+      "firstAuthor": "Lasse R. Kristensen",
+      "firstAffiliation": "Aarhus University（デンマーク）",
+      "corresponding": "Torben R. Jensen（Aarhus University）",
+      "summary": "Na₂B₁₂H₁₂の高エネルギーボールミリングにより動的無秩序を持つ高温β相への転移を促進し、60 °CでNa⁺イオン伝導率2.8×10⁻³ S/cm、活性化エネルギー0.393 eVを達成した。Naの析出・溶解も100サイクルを超えて安定した。掲載号の発行日：2026年12月8日。",
+      "novelty": "化学組成を変えることなく機械化学処理で高速イオン伝導を示す相を得て、室温から300 °Cまでの熱サイクルに対する安定性とNa電池への応用可能性を示した。",
+      "url": "https://doi.org/10.1021/acs.chemmater.6c02020",
+      "source": "curated"
+    },
+    {
+      "id": "10.1002/pssa.70631",
+      "title": "Structural Characteristics of ScAlN Films Grown on N-Polar GaN by Sputter Epitaxy",
+      "journal": "physica status solidi (a)",
+      "date": "2026-12-15",
+      "added": "2027-01-02",
+      "category": "Chemistry",
+      "tags": [
+        "Thin Films",
+        "Epitaxy",
+        "Nitride",
+        "ScAlN",
+        "Ferroelectric Materials",
+        "Polarity"
+      ],
+      "firstAuthor": "Kazuhisa Ikeda",
+      "firstAffiliation": "東京理科大学（日本）",
+      "corresponding": "Atsushi Kobayashi（東京理科大学）",
+      "summary": "N極性GaN基板上にScAlN薄膜を500–825 °Cでスパッタエピタキシー成長させ、775 °C以上で結晶配向性が改善した。KOHエッチングはGaNからのN極性継承を示唆し、逆格子マッピングではSc約12%の膜でGaNとの面内ピーク位置差が最小となった。",
+      "novelty": "N極性GaN上でのScAlNスパッタエピタキシーにおける成長温度、極性および組成依存の面内格子整合性を示した。",
+      "url": "https://doi.org/10.1002/pssa.70631",
+      "source": "curated"
     }
   ],
   "notes": "Unreviewed metadata candidates; corresponding authors and summaries not verified."
